@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="./banner.png.png" width="100%" alt="Keerti A Chavhan" />
-
+<img src="./banner.png" width="100%" alt="Keerti A Chavhan" />
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=E879F9&center=true&vCenter=true&width=640&lines=Final-Year+BCA+%7C+Rani+Channamma+University;Supervised,+Unsupervised+%26+Deep+Learning;RAG+Pipelines,+Computer+Vision+%26+ML+APIs" alt="Typing SVG" />
 
 <p>
