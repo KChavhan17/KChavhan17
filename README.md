@@ -58,11 +58,11 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=KChavhan17&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="165" src="https://streak-stats.demolab.com/?user=KChavhan17&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=KChavhan17&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KChavhan17&layout=compact&theme=tokyonight&hide_border=true" />
+![Public Repos](https://img.shields.io/github/followers/KChavhan17?style=for-the-badge&color=58A6FF&labelColor=1A1B27&logo=github)
+![Stars](https://img.shields.io/github/stars/KChavhan17?style=for-the-badge&color=F7931E&labelColor=1A1B27&logo=github)
 
 </div>
