@@ -5,7 +5,7 @@
 🚀 Aspiring Web Developer  
 
 
-💻 Currently learning JavaScript 
+💻 Currently learning AIML
 
 
 🔥 Building small projects daily  
