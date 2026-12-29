@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,50:5b21b6,100:db2777&height=135&section=header&text=Keerti%20Chavhan&fontSize=38&fontColor=fdf4ff&animation=twinkling" alt="Keerti Chavhan" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,50:5b21b6,100:db2777&height=135&section=header&text=Keerti%20Chavhan&fontSize=38&fontColor=fdf4ff&animation=twinkling" alt="Keerti A Chavhan" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=E879F9&center=true&vCenter=true&width=640&lines=Final-Year+BCA+%7C+Rani+Channamma+University;Supervised,+Unsupervised+%26+Deep+Learning;RAG+Pipelines,+Computer+Vision+%26+ML+APIs" alt="Typing SVG" />
 
