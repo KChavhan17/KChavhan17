@@ -53,21 +53,7 @@
 
 ---
 
-### 🏆 Certifications
 
-- **Oracle Agentic AI** — Certified (with Oracle Badge)
-- **Deloitte Data Analytics** — Virtual Job Simulation (Forage)
-- **IoT Platforms Overview** — Infosys Springboard
-
----
-
-### 💡 Experience & Hackathons
-
-- **AI/ML Intern** — Built and deployed supervised, unsupervised, and clustering web apps (`KMeans_Django`, `CustomerSegmentation`, `Face-Recognition-System`, `Student_Performance`).
-- **BLDE AI Hackathon** — Participant
-- **Anvil Hackathon** — Participant
-
----
 
 ### 📂 More Projects & Experiments
 
