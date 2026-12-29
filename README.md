@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Keerti+Chavhan;Final-Year+BCA+%7C+AI+%26+ML+Developer;Building+RAG%2C+Computer+Vision+%26+ML+Apps" alt="Typing SVG" />
 
 <p>
@@ -54,6 +53,23 @@
 
 ---
 
+### 🏆 Experience & Certifications
+
+- **AI/ML Intern** — Built and deployed supervised, unsupervised, and clustering web apps (`KMeans_Django`, `CustomerSegmentation`, `Face-Recognition-System`, `Student_Performance`).
+- **Deloitte Forensic Technology** — Virtual Job Simulation (Forage), built Tableau dashboard & data analysis.
+- **IoT Platforms Overview** — Infosys Springboard Certified.
+
+---
+
+### 📂 More Projects & Experiments
+
+- **[hierarchical_project](https://github.com/KChavhan17/PROJECT/tree/main/UNSUPERVISED_LEARNING/hierarchical_project)** — Hierarchical clustering with dendrogram & scatter plots (Django).
+- **[financial-institution](https://github.com/KChavhan17/financial-institution)** — Loan approval prediction using KNN & Decision Trees with Tkinter GUI.
+- **[NAIVE_BAYES_FLASK](https://github.com/KChavhan17/NAIVE_BAYES_FLASK)** — Classification web app deployed with Flask.
+- **[salary_predictor](https://github.com/KChavhan17/salary_predictor)** — Linear Regression salary prediction API & web interface.
+
+---
+
 ### 📊 GitHub Analytics
 
 <div align="center">
@@ -62,7 +78,18 @@
 
 <br/><br/>
 
-![Public Repos](https://img.shields.io/github/followers/KChavhan17?style=for-the-badge&color=58A6FF&labelColor=1A1B27&logo=github)
+![Followers](https://img.shields.io/github/followers/KChavhan17?style=for-the-badge&color=58A6FF&labelColor=1A1B27&logo=github)
 ![Stars](https://img.shields.io/github/stars/KChavhan17?style=for-the-badge&color=F7931E&labelColor=1A1B27&logo=github)
+![Profile Views](https://komarev.com/ghpvc/?username=KChavhan17&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS)
+
+</div>
+
+---
+
+### 📫 Let's Connect
+
+<div align="center">
+
+Open to **AI/ML, Data Science, and Python/Django internships & 2027 graduate roles**.
 
 </div>
