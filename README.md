@@ -46,21 +46,19 @@
 
 | Project | Focus | Tech |
 | :--- | :--- | :--- |
-| **[CustomerSegmentation](https://github.com/KChavhan17/PROJECT/tree/main/UNSUPERVISED_LEARNING/CustomerSegmentation)** | K-Means & Hierarchical (Ward) clustering dashboard with elbow & dendrogram plots | Django, scikit-learn |
-| **[Face-Recognition-System](https://github.com/KChavhan17/Face-Recognition-System)** | End-to-end real-time face recognition web app deployed on HF Spaces & Render | Flask, OpenCV, dlib, KNN |
-| **[Chroma-RAG-Query-Pipeline](https://github.com/KChavhan17/Chroma-RAG-Query-Pipeline)** | Document QA pipeline using vector embeddings and Gemini | LangChain, Chroma, Streamlit |
-| **[KMeans_Django](https://github.com/KChavhan17/PROJECT/tree/main/UNSUPERVISED_LEARNING/KMeans_Django)** | Unsupervised clustering dashboard with visual analytics | Django, Pandas, Matplotlib |
+| **[Customer Segmentation (K-Means Clustering & Hierarchical)](https://github.com/KChavhan17/PROJECT/tree/main/UNSUPERVISED_LEARNING/CustomerSegmentation)** | K-Means & Hierarchical clustering web app | Django, scikit-learn |
+| **[Naive Bayes Flask](https://github.com/KChavhan17/PROJECT/tree/main/NAIVE_BAYES_FLASK)** | Classification web application | Python, Flask |
+| **[Salary Predictor](https://github.com/KChavhan17/PROJECT/tree/main/ML%20MODELS)** | Supervised salary prediction models | Python, scikit-learn |
+| **[BMI Calculator](https://github.com/KChavhan17/WP-Files/tree/main/BMI--Calculator--main)** | Interactive web calculator | Web |
 
 ---
 
-
-
 ### 📂 More Projects & Experiments
 
-- **[hierarchical_project](https://github.com/KChavhan17/PROJECT/tree/main/UNSUPERVISED_LEARNING/hierarchical_project)** — Hierarchical clustering with dendrogram & scatter plots (Django).
-- **[financial-institution](https://github.com/KChavhan17/financial-institution)** — Loan approval prediction using KNN & Decision Trees with Tkinter GUI.
-- **[NAIVE_BAYES_FLASK](https://github.com/KChavhan17/NAIVE_BAYES_FLASK)** — Classification web app deployed with Flask.
-- **[salary_predictor](https://github.com/KChavhan17/salary_predictor)** — Linear Regression salary prediction API & web interface.
+- **[Customer Segmentation (K-Means Clustering & Hierarchical)](https://github.com/KChavhan17/PROJECT/tree/main/UNSUPERVISED_LEARNING/CustomerSegmentation)** — Unsupervised segmentation & clustering workflows.
+- **[Naive Bayes Flask](https://github.com/KChavhan17/PROJECT/tree/main/NAIVE_BAYES_FLASK)** — Flask inference endpoint & UI.
+- **[Salary Predictor](https://github.com/KChavhan17/PROJECT/tree/main/ML%20MODELS)** — ML model experiments.
+- **[BMI Calculator](https://github.com/KChavhan17/WP-Files/tree/main/BMI--Calculator--main)** — Frontend utility project.
 
 ---
 
