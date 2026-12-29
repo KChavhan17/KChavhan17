@@ -55,7 +55,7 @@
 - REST APIs & Auth (Django, Flask, Postman)
 
   
-- Backend DevelopmenT
+- Backend Development
 
 
 
