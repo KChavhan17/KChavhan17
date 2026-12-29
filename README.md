@@ -21,13 +21,13 @@
 ## 🌱 What I'm Doing Now
 
 
-- Practicing JavaScript fundamentals
+- - Supervised, unsupervised algorithms, and model APIs
 
   
 - Learning Data Structures & Algorithms
 
   
-- Building HTML & CSS mini projects
+- * Building Django, Flask, and Streamlit ML web apps
 
   
 - Improving GitHub skills
@@ -40,22 +40,22 @@
 ## 🛠 Skills I'm Learning
 
 
-- HTML
+- Supervised, Unsupervised, and Deep Learning
 
   
-- CSS
+- RAG Pipelines (LangChain, Chroma)
 
 
-- JavaScript
-
-  
-- GitHub
+- Model APIs & Deployment (Hugging Face, Render)
 
   
-- Database (Basics)
+- Feature Engineering & Evaluation (scikit-learn, NumPy, Pandas)
 
   
-- Backend Development (Next Step)
+- REST APIs & Auth (Django, Flask, Postman)
+
+  
+- Backend DevelopmenT
 
 
 
