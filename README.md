@@ -27,7 +27,7 @@
 - Learning Data Structures & Algorithms
 
   
-- * Building Django, Flask, and Streamlit ML web apps
+-  Building Django, Flask, and Streamlit ML web apps
 
   
 - Improving GitHub skills
