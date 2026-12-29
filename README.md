@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Keerti+Chavhan;Final-Year+BCA+%7C+AI+%26+ML+Developer;Building+RAG%2C+Computer+Vision+%26+ML+Apps" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,50:5b21b6,100:db2777&height=135&section=header&text=Keerti%20Chavhan&fontSize=38&fontColor=fdf4ff&animation=twinkling" alt="Keerti Chavhan" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=E879F9&center=true&vCenter=true&width=640&lines=Final-Year+BCA+%7C+Rani+Channamma+University;Supervised,+Unsupervised+%26+Deep+Learning;RAG+Pipelines,+Computer+Vision+%26+ML+APIs" alt="Typing SVG" />
 
 <p>
   <a href="https://github.com/KChavhan17"><img src="https://img.shields.io/badge/GitHub-KChavhan17-181717?style=for-the-badge&logo=github" /></a>
@@ -42,23 +44,31 @@
 
 ---
 
-### 🚀 Featured Projects
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:6d28d9,100:ec4899&height=95&section=header&text=Featured%20Projects&fontSize=26&fontColor=f5f3ff&animation=twinkling" alt="Featured Projects" />
+</div>
 
 | Project | Focus | Tech |
 | :--- | :--- | :--- |
-| **[Customer Segmentation (K-Means Clustering & Hierarchical)](https://github.com/KChavhan17/PROJECT/tree/main/UNSUPERVISED_LEARNING/CustomerSegmentation)** | K-Means & Hierarchical clustering web app | Django, scikit-learn |
-| **[Naive Bayes Flask](https://github.com/KChavhan17/PROJECT/tree/main/NAIVE_BAYES_FLASK)** | Classification web application | Python, Flask |
+| **[Customer Segmentation (K-Means Clustering & Hierarchical)](https://github.com/KChavhan17/PROJECT/tree/main/UNSUPERVISED_LEARNING/CustomerSegmentation)** | Unsupervised segmentation & clustering web app | Django, scikit-learn |
+| **[Naive Bayes Flask](https://github.com/KChavhan17/PROJECT/tree/main/NAIVE_BAYES_FLASK)** | Classification web application & UI | Python, Flask |
 | **[Salary Predictor](https://github.com/KChavhan17/PROJECT/tree/main/ML%20MODELS)** | Supervised salary prediction models | Python, scikit-learn |
 | **[BMI Calculator](https://github.com/KChavhan17/WP-Files/tree/main/BMI--Calculator--main)** | Interactive web calculator | Web |
 
 ---
 
-### 📂 More Projects & Experiments
+### 🪄 Interactive Lab Notes
 
-- **[Customer Segmentation (K-Means Clustering & Hierarchical)](https://github.com/KChavhan17/PROJECT/tree/main/UNSUPERVISED_LEARNING/CustomerSegmentation)** — Unsupervised segmentation & clustering workflows.
-- **[Naive Bayes Flask](https://github.com/KChavhan17/PROJECT/tree/main/NAIVE_BAYES_FLASK)** — Flask inference endpoint & UI.
-- **[Salary Predictor](https://github.com/KChavhan17/PROJECT/tree/main/ML%20MODELS)** — ML model experiments.
-- **[BMI Calculator](https://github.com/KChavhan17/WP-Files/tree/main/BMI--Calculator--main)** — Frontend utility project.
+<details>
+<summary><strong>Click to unfold current AI/ML focus & experiments</strong></summary>
+
+<br/>
+
+- **Unsupervised Clustering:** Elbow curves, silhouette checks, dendrograms, and customer segment dashboards.
+- **Model Serving:** Turning trained estimators into Flask, Django, and Streamlit endpoints.
+- **Retrieval & Vision:** Experimenting with vector search, RAG workflows, and OpenCV pipelines.
+
+</details>
 
 ---
 
@@ -70,18 +80,18 @@
 
 <br/><br/>
 
-![Followers](https://img.shields.io/github/followers/KChavhan17?style=for-the-badge&color=58A6FF&labelColor=1A1B27&logo=github)
-![Stars](https://img.shields.io/github/stars/KChavhan17?style=for-the-badge&color=F7931E&labelColor=1A1B27&logo=github)
-![Profile Views](https://komarev.com/ghpvc/?username=KChavhan17&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/KChavhan17?style=for-the-badge&color=C084FC&labelColor=1A1B27&logo=github)
+![Stars](https://img.shields.io/github/stars/KChavhan17?style=for-the-badge&color=F472B6&labelColor=1A1B27&logo=github)
+![Profile Views](https://komarev.com/ghpvc/?username=KChavhan17&color=38BDF8&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-### 📫 Let's Connect
-
 <div align="center">
 
 Open to **AI/ML, Data Science, and Python/Django internships & 2027 graduate roles**.
+
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:db2777,50:5b21b6,100:0f172a&height=75&section=footer&animation=twinkling" alt="Footer Wave" />
 
 </div>
