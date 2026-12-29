@@ -21,7 +21,7 @@
 ## 🌱 What I'm Doing Now
 
 
-- - Supervised, unsupervised algorithms, and model APIs
+-  Supervised, unsupervised algorithms, and model APIs
 
   
 - Learning Data Structures & Algorithms
